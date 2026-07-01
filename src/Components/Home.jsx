@@ -150,30 +150,20 @@ export default function Home() {
 
             <div className="flex gap-4">
               <a
-                href="https://github.com/yourusername"
+                href="https://github.com/gaurav-kumar-dev"
                 target="_blank"
                 rel="noreferrer"
                 className={`p-3 rounded-lg transition ${
                   isDark
                     ? "bg-gray-800 hover:bg-gray-700"
-                    : "bg-gray-200 hover:bg-gray-300"
+                    : "bg-gray-800 hover:bg-gray-900"
                 }`}
               >
                 {/* <Github size={22} /> */}
+                <img src="github-white-icon.png" alt="" width={"20px"}/>
               </a>
 
-              <a
-                href="https://linkedin.com/in/yourusername"
-                target="_blank"
-                rel="noreferrer"
-                className={`p-3 rounded-lg transition ${
-                  isDark
-                    ? "bg-gray-800 hover:bg-gray-700"
-                    : "bg-gray-200 hover:bg-gray-300"
-                }`}
-              >
-                {/* <Linkedin size={22} /> */}
-              </a>
+             
             </div>
           </div>
 
